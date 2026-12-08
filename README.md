@@ -114,6 +114,29 @@ My focus is on building AI systems that go beyond prototypes by combining retrie
 
 ## 🚀 Featured Projects
 
+
+### 1-🏙️ AI-Powered SmartCityIQ – Intelligent Civic Grievance Management Platform
+
+Built an end-to-end AI-powered civic grievance management platform that streamlines complaint processing, verification, assignment, and resolution through AI-driven workflows and role-based automation.
+
+🤖 AI-Powered Complaint Analysis: Implemented intelligent complaint classification, duplicate detection using TF-IDF similarity, priority assessment, and department routing.
+
+🧠 Agentic AI Workflows: Integrated LangGraph-based workflows for complaint processing, evidence analysis, and automated work-order orchestration.
+
+🔍 Multimodal Evidence Verification: Developed AI-assisted verification workflows to analyze complaint descriptions and supporting images, with human-in-the-loop approval.
+
+👥 Role-Based Access Control: Implemented secure portals and permissions for citizens, field workers, department officers, verification officers, and administrators.
+
+📍 Geospatial Complaint Tracking: Integrated PostgreSQL with PostGIS to support location-based complaint tracking and map visualization.
+
+⚙️ Backend & Testing: Developed asynchronous FastAPI REST APIs, JWT authentication, and comprehensive Pytest unit and API tests.
+
+🔔 End-to-End Workflow Management: Implemented complaint lifecycle tracking, field-worker assignments, resolution submissions, and administrative approval workflows.
+
+Tech Stack: Python, FastAPI, LangGraph, PostgreSQL, PostGIS, React, Pydantic, JWT, Docker, REST APIs, Pytest
+
+🔗 GitHub Repository: https://github.com/Rohit2332000/SmartCityIQ
+
 ### 1. 📊 AI-Powered Retail Sales Forecasting & Decision Support Platform
 
 An end-to-end, FDE-inspired AI platform that transforms retail data into actionable insights through **30-day sales forecasting and GenAI-powered business analytics**.
