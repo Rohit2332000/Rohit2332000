@@ -137,7 +137,7 @@ Tech Stack: Python, FastAPI, LangGraph, PostgreSQL, PostGIS, React, Pydantic, JW
 
 🔗 GitHub Repository: https://github.com/Rohit2332000/SmartCityIQ
 
-### 1. 📊 AI-Powered Retail Sales Forecasting & Decision Support Platform
+### 2. 📊 AI-Powered Retail Sales Forecasting & Decision Support Platform
 
 An end-to-end, FDE-inspired AI platform that transforms retail data into actionable insights through **30-day sales forecasting and GenAI-powered business analytics**.
 
@@ -156,7 +156,7 @@ An end-to-end, FDE-inspired AI platform that transforms retail data into actiona
 
 🔗 [Backend Repository](https://github.com/Rohit2332000/AI-Powered-Retail-Sales-Forecasting-System) · [Frontend Repository](https://github.com/Rohit2332000/AI-Powered-Retail-Sales-Forecasting-System-Frontend) · [Experimentation Dataset](https://drive.google.com/drive/folders/1Rh1YtKZTXukYIgCtDDFW6H31ZAbgabEM?usp=sharing)
 
-### 2. 🤖 Agentic AI Assistant with MCP Integration
+### 3. 🤖 Agentic AI Assistant with MCP Integration
 
 Built a tool-using AI assistant that executes multi-step tasks by integrating LLMs, LangGraph, and custom Model Context Protocol (MCP) servers.
 
@@ -169,7 +169,7 @@ Built a tool-using AI assistant that executes multi-step tasks by integrating LL
 
 🔗 [GitHub Repository](https://github.com/rohit2332000/mcp-powered-assistant)
 
-### 3. ✈️ Aircraft Maintenance Intelligence System
+### 4. ✈️ Aircraft Maintenance Intelligence System
 
 Developed an AI-powered maintenance intelligence system combining telemetry anomaly detection, retrieval-augmented generation, and LLM-based maintenance recommendations.
 
@@ -181,7 +181,7 @@ Developed an AI-powered maintenance intelligence system combining telemetry anom
 
 🔗 [GitHub Repository](https://github.com/rohit2332000/aircraft-maintenance-intelligence)
 
-### 4. 🔎 RAG Evaluation with DeepEval
+### 5. 🔎 RAG Evaluation with DeepEval
 
 Built an evaluation workflow for assessing retrieval and generation quality in RAG applications.
 
@@ -193,7 +193,7 @@ Built an evaluation workflow for assessing retrieval and generation quality in R
 
 🔗 [GitHub Repository](https://github.com/rohit2332000/RAG_EVALUATION_using_DeepEVAL)
 
-### 5. 🌍 Agentic Trip Planning System
+### 6. 🌍 Agentic Trip Planning System
 
 Developed an agentic travel-planning application that generates personalized itineraries using coordinated workflows and live information sources.
 
@@ -205,7 +205,7 @@ Developed an agentic travel-planning application that generates personalized iti
 
 🔗 [GitHub Repository](https://github.com/rohit2332000/agentic-trip-planning-system)
 
-### 6. 🖼️ Multimodal RAG System
+### 7. 🖼️ Multimodal RAG System
 
 Built an intelligent knowledge assistant for searching across YouTube videos, PDFs, and documents.
 
@@ -217,7 +217,7 @@ Built an intelligent knowledge assistant for searching across YouTube videos, PD
 
 🔗 [GitHub Repository](https://github.com/rohit2332000/Multimodal-AI-system)
 
-### 7. ✍️ Agentic Blogger
+### 8. ✍️ Agentic Blogger
 
 Created an AI-powered content-generation workflow that coordinates planning, research, drafting, and content export.
 
